@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="description" content="Explore Chinese history from Shang to Qing through 12 research questions, museum objects and historical sources. Compare Qin Shi Huang, Li Bai and Zheng He."><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chinese Dynasties | Research Board</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="description" content="Explore Chinese history from Shang to Qing through 12 research questions, museum objects and historical sources. Compare twelve figures and explore historical links with Sabah and Melaka."><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chinese History &amp; Policy Archive</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101719;color:#f7f1e2;font:15px/1.55 system-ui,sans-serif;--gold:#efcc88;--line:#394344;color-scheme:dark}main,nav{width:min(1120px,92%);margin:auto}nav,header,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}nav{height:72px}strong,h1,h2,h3{font-family:Georgia,serif;font-weight:400;margin:0;line-height:1.16}strong{font-size:21px}b{display:inline-grid;place-items:center;background:#a63d2e;color:white;width:34px;height:36px;margin-right:10px;border:2px double #ed9881;vertical-align:middle;font:23px serif}button,input,select{font:inherit;color:inherit;border:1px solid var(--line);background:#192224;padding:9px 14px;border-radius:7px}button,select{cursor:pointer}button:hover,select:hover{border-color:var(--gold)}:focus-visible{outline:3px solid #ffdb91;outline-offset:3px}header{position:relative;isolation:isolate;overflow:hidden;background:#1b292b;border-radius:12px;padding:36px}svg{position:absolute;right:0;bottom:0;height:100%;z-index:-1}header:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#1b292b 25%,transparent 82%);z-index:-1}header div{z-index:1;text-shadow:0 2px 8px #121819}h1{font-size:clamp(36px,5vw,62px);letter-spacing:-.035em;margin:9px 0}small,label{font:600 11px system-ui;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}p{color:#c4cfcb;margin:7px 0 0}section{padding:24px 0 0}h2{font-size:26px}h2 span{font:14px Georgia;color:var(--gold);margin-right:12px}input{width:192px;font-size:14px}article,.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}.card{text-align:left;padding:17px 20px;position:relative;overflow:hidden;min-height:127px}.card i{position:absolute;right:14px;top:4px;font:48px serif;color:#bba27633}.card em{display:block;color:var(--gold);font:14px Georgia;margin-bottom:7px}.card strong{display:block;font-size:23px}.card p{font-size:14px}.card[aria-pressed=true]{background:#302c23;border-color:#d6ac62}.card[aria-pressed=true] strong:after{content:' ✓';color:var(--gold);font-size:16px}aside{margin:26px 0;border:1px solid #856e48;border-radius:10px;padding:24px;background:linear-gradient(115deg,#282820,#182123)}h3{font-size:23px;margin:10px 0}article{grid-template-columns:1fr 1fr;margin-top:20px;border-top:1px solid var(--line);padding-top:14px}aside button{margin-top:14px;color:var(--gold)}footer{padding:0 0 40px}select{max-width:100%}#prompt{font-family:Georgia;font-size:19px} [hidden]{display:none!important}
 @media(max-width:760px){.grid,article{grid-template-columns:1fr;gap:8px}.card{min-height:0;padding:12px 15px}.card em{margin:0 0 4px}.card p{margin:3px 0 0}header{padding:22px 16px 90px}svg{height:72%;right:-45px;opacity:.7}header div{background:linear-gradient(#1b292b99,transparent)}input{width:42%;padding:8px}h2{font-size:22px}h2 span{margin-right:6px}footer .row{align-items:start;flex-direction:column}aside{padding:17px}nav button{font-size:13px}strong{font-size:18px}}
@@ -24,10 +24,11 @@ details a{display:inline-block;margin-top:18px}
 #timeline .row{flex-wrap:wrap}
 @media(max-width:760px){summary{grid-template-columns:1fr 24px;gap:4px}summary span,summary strong{grid-column:1}summary:after{grid-column:2;grid-row:1/3}#compare .row{flex-wrap:wrap}}
 </style>
-<nav><strong><b lang="zh">史</b>Study Board</strong><button id="reset">↺ Reset board</button></nav>
-<main>
-<header>
-<svg viewBox="0 0 740 240" aria-hidden="true">
+<style>
+nav{height:auto;min-height:72px;flex-wrap:wrap;padding:12px 0}nav button{padding:7px 11px}nav strong{margin-right:auto}header h1{font-size:clamp(31px,4.6vw,56px);max-width:660px}header p{max-width:520px}#links{display:flex;gap:8px 24px;flex-wrap:wrap;padding:17px 0;border-bottom:1px solid var(--line)}a{color:var(--gold);text-underline-offset:4px}#links a{text-decoration:none}a:hover{text-decoration:underline}section{scroll-margin-top:16px;margin-bottom:26px}summary{grid-template-columns:148px minmax(205px,1fr) 1.45fr 25px}summary strong{font-size:19px}details div{max-width:890px}details a,.refs a{margin-right:14px;font-size:14px;overflow-wrap:anywhere}.refs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}h4{color:var(--gold);margin:18px 0 0}select{width:100%;min-width:0}#screen input{max-width:100%}.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:15px 0}.pane{border:1px solid var(--line);background:#182326;padding:21px;border-radius:10px;min-width:0}.pane label{display:block;margin-bottom:10px}#map{display:block;width:100%;height:auto;position:static;isolation:isolate;z-index:auto;background:#132023;border-radius:8px}#map text{font:13px system-ui;fill:#ecdfc8}#map .tick{font-size:10px;fill:#9cafad}#map g[role]{cursor:pointer}#map g[role]:hover circle,#map g[role]:focus circle{stroke:white;stroke-width:3}#map g[role]:focus{outline:none}#map g[role] circle{fill:#dfb368}#map g.chosen circle{fill:#cc493b;stroke:#fff;stroke-width:2}#map g[role] rect{fill:transparent}#map g[role] text{paint-order:stroke;stroke:#132023;stroke-width:3px}.action{background:#e5c17e;color:#161d1e;margin-top:12px}#screen{padding-bottom:40px}#screen p{line-height:1.7}#screen .dates{margin-top:12px}.lineup{margin-bottom:10px}#screen .pane p{margin-bottom:10px}#screen .row{flex-wrap:wrap}#screen article{margin:0;display:block;border:0;padding:0}#screen aside{margin:12px 0}#screen h2{margin:5px 0 12px}#screen h3{margin-top:10px}html[lang=zh] h1{line-height:1.35}html[lang=zh] small,html[lang=zh] label{letter-spacing:1px;font-size:14px}#screen summary span:last-child{display:block}
+@media(max-width:820px){.duo{grid-template-columns:1fr}summary{grid-template-columns:1fr 23px;gap:4px}summary span,summary strong{grid-column:1}summary:after{grid-column:2;grid-row:1/3}.pane{padding:15px}#screen input{width:100%}nav{gap:7px}nav strong{font-size:16px}nav button{font-size:12px}#links{gap:10px 17px}#screen .lineup{padding-left:12px}summary:before{left:-17px}details div{padding:0 10px 15px}header p{max-width:85%}}
+</style></head><body>
+<nav><strong id="brand"></strong><button id="reset"></button><button id="lang"></button></nav><main><header><svg viewBox="0 0 740 240" aria-hidden="true">
 <defs>
 <linearGradient id="haze" x2="0" y2="1"><stop stop-color="#223337"/><stop offset="1" stop-color="#a59b77"/></linearGradient>
 <g id="tower"><path fill="#121d1e" d="M-18 0H18V-18L34-24Q12-23 0-39Q-12-23-34-24L-18-18Z"/><path stroke="#d7ae6c" fill="none" d="M-34-24Q-12-23 0-39Q12-23 34-24M-10-14v8M0-14v8M10-14v8"/></g>
@@ -39,125 +40,542 @@ details a{display:inline-block;margin-top:18px}
 <g transform="translate(599 174)"><use href="#tower"/><use href="#tower" transform="translate(0 -24) scale(.87)"/><use href="#tower" transform="translate(0 -45) scale(.74)"/><use href="#tower" transform="translate(0 -63) scale(.62)"/><path stroke="#172123" stroke-width="3" d="M0-86v-15"/></g>
 <path fill="#121d1e" d="M0 240L343 204 400 222 507 202 585 168 634 171 660 192 740 137V240Z"/>
 <path stroke="#1a2729" stroke-width="2" fill="none" d="M432 53q6 0 9 5q3-7 10-8M458 68q5 0 8 4q2-5 7-6M414 69q4 0 6 3q3-5 6-5"/>
-</svg>
-<div><small>Chinese history · 中国历史</small><h1>Chinese Dynasties</h1><p>Choose an era and a person. Explore the evidence behind each story.</p></div></header>
-<section id="timeline"><div class="row"><h2>Historical timeline</h2><a href="#compare">Compare figures ↓</a></div>
-<p>Explore 12 selected periods from Shang to Qing. Open any question to examine its evidence. You can keep several open to compare them.</p>
-<div class="lineup"><details id="period-0"><summary><span>c. 1600–1046 BCE</span><strong>Shang 商</strong><span>What survives on an oracle bone?</span></summary><div><h4>What</h4><p>The Met preserves a piece of bone bearing early Chinese writing.</p><h4>Why</h4><p>Shang communities used divination to seek guidance. Writing could preserve a record of that practice.</p><h4>How</h4><p>Look at the photograph and separate the visible marks from what you need a specialist to translate.</p><h4>Conclusion</h4><p>The object provides evidence for writing on bone. Its museum label alone cannot tell us the question asked.</p><a href="https://www.metmuseum.org/art/collection/search/60695" target="_blank" rel="noopener noreferrer">The Met · Oracle bone ↗</a></div></details>
-<details id="period-1"><summary><span>c. 1046–256 BCE</span><strong>Zhou 周</strong><span>Do matching inscriptions prove a set?</span></summary><div><h4>What</h4><p>A Western Zhou wine cup belongs to a group of ritual vessels. Eleven carry inscriptions.</p><h4>Why</h4><p>Ritual objects help historians study relationships between elite families and their ancestors.</p><h4>How</h4><p>Compare the vessels in the catalogue. The curator identifies just two groups with identical texts among the eleven.</p><h4>Conclusion</h4><p>Shared inscriptions link some pieces. They do not establish that every vessel was made together.</p><a href="https://www.metmuseum.org/art/collection/search/42177" target="_blank" rel="noopener noreferrer">The Met · Ritual wine cup ↗</a></div></details>
-<details id="period-2"><summary><span>221–206 BCE</span><strong>Qin 秦</strong><span>How did officials compare records?</span></summary><div><h4>What</h4><p>Qin brought rival states under central rule.</p><h4>Why</h4><p>Local units could make quantities difficult to compare.</p><h4>How</h4><p>Officials introduced shared measures, currency and written forms across the empire.</p><h4>Conclusion</h4><p>Common standards made administration easier, but the dynasty itself lasted only a short time.</p><a href="https://www.metmuseum.org/es/essays/qin-dynasty-221-206-b-c" target="_blank" rel="noopener noreferrer">The Met · Qin dynasty ↗</a></div></details>
-<details id="period-3"><summary><span>206 BCE–220 CE</span><strong>Han 汉</strong><span>Whose voice survives in a history?</span></summary><div><h4>What</h4><p>Sima Qian compiled the Shiji, a history that includes accounts of peoples beyond Han borders.</p><h4>Why</h4><p>Later official histories drew on his example. Categories used by one author could shape how others described neighbouring societies.</p><h4>How</h4><p>Ask who named each group. Compare a label used by a Han writer with the question of how a community might describe itself.</p><h4>Conclusion</h4><p>The text reveals Han perspectives. A description by an outsider cannot establish a group’s own identity.</p><a href="https://www.metmuseum.org/essays/han-dynasty-206-b-c-220-a-d" target="_blank" rel="noopener noreferrer">The Met · Han dynasty ↗</a></div></details>
-<details id="period-4"><summary><span>220–589 CE</span><strong>Era of division 魏晋南北朝</strong><span>Can cultural change cross political borders?</span></summary><div><h4>What</h4><p>After the Han, different courts ruled territories in the north and south. Buddhism spread during these centuries.</p><h4>Why</h4><p>A single line of rulers can hide developments shared across regions.</p><h4>How</h4><p>Read the dates side by side. Sui rule began in 581, while political division continued until reunification in 589.</p><h4>Conclusion</h4><p>The start of one dynasty and the end of regional division answer different questions.</p><a href="https://afe.easia.columbia.edu/timelines/china_timeline.htm" target="_blank" rel="noopener noreferrer">Columbia · Historical periods ↗</a></div></details>
-<details id="period-5"><summary><span>581–618 CE</span><strong>Sui 隋</strong><span>Why connect older canals?</span></summary><div><h4>What</h4><p>In the seventh century the Sui linked waterways into an imperial transport system.</p><h4>Why</h4><p>Large populations needed grain from producing regions. Separate waterways limited how far cargo could travel by boat.</p><h4>How</h4><p>Connecting older stretches allowed grain and other supplies to travel over a larger inland network.</p><h4>Conclusion</h4><p>The Sui contribution was integration. Construction of individual sections had begun centuries earlier.</p><a href="https://whc.unesco.org/en/list/1443/" target="_blank" rel="noopener noreferrer">UNESCO · The Grand Canal ↗</a></div></details>
-<details id="period-6"><summary><span>618–907 CE</span><strong>Tang 唐</strong><span>What do envoys reveal about Chang’an?</span></summary><div><h4>What</h4><p>Court painters depicted visiting envoys presenting gifts.</p><h4>Why</h4><p>Diplomatic travel brought unfamiliar clothing and objects to the capital.</p><h4>How</h4><p>Look at how artists distinguish visitors while directing attention toward the ruler.</p><h4>Conclusion</h4><p>These scenes show international contact through the eyes of the court. They offer a selective view of the city.</p><a href="https://www.metmuseum.org/it/essays/internationalism-in-the-tang-dynasty-618-906" target="_blank" rel="noopener noreferrer">The Met · Tang internationalism ↗</a></div></details>
-<details id="period-7"><summary><span>907–960 CE</span><strong>Five Dynasties 五代</strong><span>Where does a painting belong?</span></summary><div><h4>What</h4><p>The Met dates Palace banquet to either the Five Dynasties or the Northern Song.</p><h4>Why</h4><p>A precise boundary between political periods can suggest more certainty than an artwork allows.</p><h4>How</h4><p>Read the word “or” in the catalogue date. It preserves two possibilities on opposite sides of 960.</p><h4>Conclusion</h4><p>Keep both possible dates in a research note. Assigning the painting to one court would require more evidence.</p><a href="https://www.metmuseum.org/art/collection/search/39543?locale=en&amp;pg=1" target="_blank" rel="noopener noreferrer">The Met · Palace banquet ↗</a></div></details>
-<details id="period-8"><summary><span>960–1279 CE</span><strong>Song 宋</strong><span>How could a carved page reach more readers?</span></summary><div><h4>What</h4><p>Song readers benefited from woodblock printing, a technique already in use before the dynasty.</p><h4>Why</h4><p>Copying a book by hand required writing out every new copy.</p><h4>How</h4><p>A printer carved a page once, inked the block and pressed paper against it repeatedly. Lower prices helped more readers obtain books.</p><h4>Conclusion</h4><p>Making copies cheaper widened access. It does not prove everyone could read or afford a book.</p><a href="https://afe.easia.columbia.edu/songdynasty-module/tech-printing.html" target="_blank" rel="noopener noreferrer">Columbia · Printing ↗</a></div></details>
-<details id="period-9"><summary><span>1271–1368 CE</span><strong>Yuan 元</strong><span>Did everyone admire blue and white?</span></summary><div><h4>What</h4><p>A Yuan stem bowl from Jingdezhen carries a lotus design painted in cobalt under its glaze.</p><h4>Why</h4><p>Its decoration shows how ceramic design drew on exchanges with the Islamic world.</p><h4>How</h4><p>Compare the object with the curator’s account of later fourteenth-century collectors who preferred single-colour glazes.</p><h4>Conclusion</h4><p>Technical innovation and elite taste could diverge. The surviving bowl cannot tell us how common each preference was.</p><a href="https://www.metmuseum.org/art/collection/search/42494" target="_blank" rel="noopener noreferrer">The Met · Lotus stem bowl ↗</a></div></details>
-<details id="period-10"><summary><span>1368–1644 CE</span><strong>Ming 明</strong><span>Why does Melaka appear in Ming history?</span></summary><div><h4>What</h4><p>Zheng He’s third expedition visited Melaka between 1409 and 1411.</p><h4>Why</h4><p>The Yongle emperor wanted rulers abroad to recognise Ming power.</p><h4>How</h4><p>Trace Malacca and Ceylon in the voyage account. Ports connected envoys and local rulers across the Indian Ocean.</p><h4>Conclusion</h4><p>The visit documents maritime contact. It does not establish Ming political control of Melaka.</p><a href="https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm" target="_blank" rel="noopener noreferrer">Columbia · Ming voyages ↗</a></div></details>
-<details id="period-11"><summary><span>1644–1912 CE</span><strong>Qing 清</strong><span>What did an emperor want viewers to see?</span></summary><div><h4>What</h4><p>Qianlong commissioned twelve scrolls about his 1751 southern tour. Scroll four depicts a flood-control inspection.</p><h4>Why</h4><p>Sediment in the Yellow River posed a challenge to water management.</p><h4>How</h4><p>Find the spillway. It directed clearer Huai water into the Yellow River to help carry silt downstream. Then locate the emperor.</p><h4>Conclusion</h4><p>The scene connects a technical project with imperial leadership. A commissioned image alone cannot measure how well the project performed.</p><a href="https://www.metmuseum.org/art/collection/search/49251" target="_blank" rel="noopener noreferrer">The Met · Xu Yang, scroll four ↗</a></div></details></div>
-<p class="dates">Dates follow <a href="https://afe.easia.columbia.edu/timelines/china_timeline.htm" target="_blank" rel="noopener noreferrer">Columbia’s chronology</a> with object-specific dates from The Met and the Tang range from its essay. Dates are approximate for early periods. Han rule was interrupted between 9 and 25 CE. Song and Yuan overlap because the Yuan dynasty was proclaimed before the Southern Song fell in 1279. This selection omits some regional states.</p></section><section id="compare"><div class="row"><h2><span>01</span>Featured eras</h2><input type="search" id="ds" aria-label="Search dynasties" placeholder="Search eras…"></div><div class="grid" id="eras"></div></section>
-<section><div class="row"><h2><span>02</span>Key figures</h2><input type="search" id="fs" aria-label="Search figures" placeholder="Search people…"></div><div class="grid" id="people"></div></section>
-<aside aria-live="polite"><small id="status"></small><h2 id="pair"></h2><p id="note"></p><button id="match"></button></aside><h2><span>04</span>Research questions</h2><p>Read both arguments, then open the sources. Which detail best supports each conclusion?</p><article id="details"></article>
-<footer><div class="row"><label for="activity">Malaysia · Study prompts</label><select id="activity"><option value="">Choose an activity</option></select></div><p id="prompt"></p><a href="#timeline">↑ Return to timeline</a></footer>
-</main>
-<script>
-const dynasties=[{id:'qin',name:'Qin dynasty',chinese:'秦朝',date:'221–206 BCE',note:'Unified competing states under imperial rule.',detail:'The first unified imperial dynasty of China, known for centralised administration and standardisation.'},{id:'tang',name:'Tang dynasty',chinese:'唐朝',date:'618–907 CE',note:'A flourishing era of poetry, trade and culture.',detail:'A major imperial era associated with cosmopolitan cities, literary achievements and long-distance exchange.'},{id:'ming',name:'Ming dynasty',chinese:'明朝',date:'1368–1644 CE',note:'Imperial restoration and maritime expeditions.',detail:'The Ming restored Han Chinese imperial rule after the Yuan and sponsored major early maritime voyages.'}];
-const figures=[{id:'qin-shi-huang',name:'Qin Shi Huang',chinese:'秦始皇',dynasty:'qin',role:'First emperor of unified China.',detail:'Established the Qin empire and promoted common systems of writing, weights and measures.',connection:'Qin Shi Huang founded the Qin empire, illustrating the dynasty’s centralising policies.'},{id:'li-bai',name:'Li Bai',chinese:'李白',dynasty:'tang',role:'Celebrated poet of the Tang era.',detail:'Known for imaginative verse about nature, friendship and freedom, he became a major figure in Chinese poetry.',connection:'Li Bai’s poetry illustrates the Tang dynasty’s literary and cultural achievements.'},{id:'zheng-he',name:'Zheng He',chinese:'郑和',dynasty:'ming',role:'Admiral and maritime envoy.',detail:'Led Ming-sponsored voyages across the Indian Ocean, including visits to the Malay Peninsula.',connection:'Zheng He’s voyages illustrate the early Ming dynasty’s maritime diplomacy and overseas connections.'}];
-const starters=[{id:'kk',title:'Kota Kinabalu classroom',prompt:'Compare Qin unification with a classroom discussion on shared rules.',d:'qin',f:'qin-shi-huang'},{id:'penang',title:'Penang poetry circle',prompt:'Explore Tang cultural life by reading a poem by Li Bai.',d:'tang',f:'li-bai'},{id:'melaka',title:'Melaka museum activity',prompt:'Use Zheng He to investigate Ming maritime connections.',d:'ming',f:'zheng-he'}];
-const sources=[
-['The Met · Qin Dynasty','https://www.metmuseum.org/es/essays/qin-dynasty-221-206-b-c'],
-['The Met · Internationalism in the Tang Dynasty','https://www.metmuseum.org/it/essays/internationalism-in-the-tang-dynasty-618-906'],
-['Columbia University · The Ming Voyages','https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm'],
-['Poetry Foundation · Li Bai, translated by Sam Hamill','https://www.poetryfoundation.org/poems/48711/zazen-on-ching-ting-mountain']
+</svg><div><small id="kicker"></small><h1 id="headline"></h1><p id="intro"></p></div></header>
+<div id="links"></div><div id="screen">
+<section id="timeline"><div class="row"><h2 id="tt"></h2><input id="find" type="search"></div><p id="guide"></p><div class="lineup" id="periods"></div><p id="empty" hidden></p><div class="dates" id="dating"></div></section>
+<section id="policy"></section>
+<section id="atlas"><h2 id="mt"></h2><p id="mg"></p><div class="duo"><svg id="map" viewBox="0 0 390 420" role="group"></svg><div class="pane"><label for="place" id="pl"></label><select id="place"></select><div id="site" aria-live="polite"></div></div></div></section>
+<section id="malaysia"></section>
+<section id="compare"><h2 id="ct"></h2><div class="duo"><div class="pane"><label id="dl" for="era"></label><select id="era"></select><div id="erainfo"></div></div><div class="pane"><label id="fl" for="person"></label><input type="search" id="personsearch" style="width:100%;margin-bottom:8px"><select id="person"></select><div id="bio"></div></div></div><aside id="pair" aria-live="polite"></aside><div class="pane"><label id="al" for="activity"></label><select id="activity"></select><p id="task"></p></div></section>
+<section id="method"></section><a href="#links" id="top"></a></div></main><script>
+const R=[
+ [
+  "Shang 商",
+  "c. 1600–1046 BCE",
+  "What survives on an oracle bone?",
+  "The Met preserves a piece of bone bearing early Chinese writing.",
+  "Shang communities used divination to seek guidance. Writing could preserve a record of that practice.",
+  "Look at the photograph and separate the visible marks from what you need a specialist to translate.",
+  "The object provides evidence for writing on bone. Its museum label alone cannot tell us the question asked.",
+  "The Met · Oracle bone",
+  "https://www.metmuseum.org/art/collection/search/60695"
+ ],
+ [
+  "Zhou 周",
+  "c. 1046–256 BCE",
+  "Do matching inscriptions prove a set?",
+  "A Western Zhou wine cup belongs to a group of ritual vessels. Eleven carry inscriptions.",
+  "Ritual objects help historians study relationships between elite families and their ancestors.",
+  "Compare the vessels in the catalogue. The curator identifies just two groups with identical texts among the eleven.",
+  "Shared inscriptions link some pieces. They do not establish that every vessel was made together.",
+  "The Met · Ritual wine cup",
+  "https://www.metmuseum.org/art/collection/search/42177"
+ ],
+ [
+  "Qin 秦",
+  "221–206 BCE",
+  "How did officials compare records?",
+  "Qin brought rival states under central rule.",
+  "Local units could make quantities difficult to compare.",
+  "Officials introduced shared measures, currency and written forms across the empire.",
+  "Common standards made administration easier, but the dynasty itself lasted only a short time.",
+  "The Met · Qin dynasty",
+  "https://www.metmuseum.org/es/essays/qin-dynasty-221-206-b-c"
+ ],
+ [
+  "Han 汉",
+  "206 BCE–220 CE",
+  "Whose voice survives in a history?",
+  "Sima Qian compiled the Shiji, a history that includes accounts of peoples beyond Han borders.",
+  "Later official histories drew on his example. Categories used by one author could shape how others described neighbouring societies.",
+  "Ask who named each group. Compare a label used by a Han writer with the question of how a community might describe itself.",
+  "The text reveals Han perspectives. A description by an outsider cannot establish a group’s own identity.",
+  "The Met · Han dynasty",
+  "https://www.metmuseum.org/essays/han-dynasty-206-b-c-220-a-d"
+ ],
+ [
+  "Era of division 魏晋南北朝",
+  "220–589 CE",
+  "Can cultural change cross political borders?",
+  "After the Han, different courts ruled territories in the north and south. Buddhism spread during these centuries.",
+  "A single line of rulers can hide developments shared across regions.",
+  "Read the dates side by side. Sui rule began in 581, while political division continued until reunification in 589.",
+  "The start of one dynasty and the end of regional division answer different questions.",
+  "Columbia · Historical periods",
+  "https://afe.easia.columbia.edu/timelines/china_timeline.htm"
+ ],
+ [
+  "Sui 隋",
+  "581–618 CE",
+  "Why connect older canals?",
+  "In the seventh century the Sui linked waterways into an imperial transport system.",
+  "Large populations needed grain from producing regions. Separate waterways limited how far cargo could travel by boat.",
+  "Connecting older stretches allowed grain and other supplies to travel over a larger inland network.",
+  "The Sui contribution was integration. Construction of individual sections had begun centuries earlier.",
+  "UNESCO · The Grand Canal",
+  "https://whc.unesco.org/en/list/1443/"
+ ],
+ [
+  "Tang 唐",
+  "618–907 CE",
+  "What do envoys reveal about Chang’an?",
+  "Court painters depicted visiting envoys presenting gifts.",
+  "Diplomatic travel brought unfamiliar clothing and objects to the capital.",
+  "Look at how artists distinguish visitors while directing attention toward the ruler.",
+  "These scenes show international contact through the eyes of the court. They offer a selective view of the city.",
+  "The Met · Tang internationalism",
+  "https://www.metmuseum.org/it/essays/internationalism-in-the-tang-dynasty-618-906"
+ ],
+ [
+  "Five Dynasties 五代",
+  "907–960 CE",
+  "Where does a painting belong?",
+  "The Met dates Palace banquet to either the Five Dynasties or the Northern Song.",
+  "A precise boundary between political periods can suggest more certainty than an artwork allows.",
+  "Read the word “or” in the catalogue date. It preserves two possibilities on opposite sides of 960.",
+  "Keep both possible dates in a research note. Assigning the painting to one court would require more evidence.",
+  "The Met · Palace banquet",
+  "https://www.metmuseum.org/art/collection/search/39543?locale=en&pg=1"
+ ],
+ [
+  "Song 宋",
+  "960–1279 CE",
+  "How could a carved page reach more readers?",
+  "Song readers benefited from woodblock printing, a technique already in use before the dynasty.",
+  "Copying a book by hand required writing out every new copy.",
+  "A printer carved a page once, inked the block and pressed paper against it repeatedly. Lower prices helped more readers obtain books.",
+  "Making copies cheaper widened access. It does not prove everyone could read or afford a book.",
+  "Columbia · Printing",
+  "https://afe.easia.columbia.edu/songdynasty-module/tech-printing.html"
+ ],
+ [
+  "Yuan 元",
+  "1271–1368 CE",
+  "Did everyone admire blue and white?",
+  "A Yuan stem bowl from Jingdezhen carries a lotus design painted in cobalt under its glaze.",
+  "Its decoration shows how ceramic design drew on exchanges with the Islamic world.",
+  "Compare the object with the curator’s account of later fourteenth-century collectors who preferred single-colour glazes.",
+  "Technical innovation and elite taste could diverge. The surviving bowl cannot tell us how common each preference was.",
+  "The Met · Lotus stem bowl",
+  "https://www.metmuseum.org/art/collection/search/42494"
+ ],
+ [
+  "Ming 明",
+  "1368–1644 CE",
+  "Why does Melaka appear in Ming history?",
+  "Zheng He’s third expedition visited Melaka between 1409 and 1411.",
+  "The Yongle emperor wanted rulers abroad to recognise Ming power.",
+  "Trace Malacca and Ceylon in the voyage account. Ports connected envoys and local rulers across the Indian Ocean.",
+  "The visit documents maritime contact. It does not establish Ming political control of Melaka.",
+  "Columbia · Ming voyages",
+  "https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm"
+ ],
+ [
+  "Qing 清",
+  "1644–1912 CE",
+  "What did an emperor want viewers to see?",
+  "Qianlong commissioned twelve scrolls about his 1751 southern tour. Scroll four depicts a flood-control inspection.",
+  "Sediment in the Yellow River posed a challenge to water management.",
+  "Find the spillway. It directed clearer Huai water into the Yellow River to help carry silt downstream. Then locate the emperor.",
+  "The scene connects a technical project with imperial leadership. A commissioned image alone cannot measure how well the project performed.",
+  "The Met · Xu Yang, scroll four",
+  "https://www.metmuseum.org/art/collection/search/49251"
+ ]
 ];
-// Each record contains a question, four answers and a source number.
-const research={
-qin:['How did Qin turn separate states into one administration?',
-'In 221 BCE, Qin completed its conquest of rival states. The new empire brought regions with different local practices under one ruler.',
-'Imagine two officials recording grain taxes with different units. Even if both write “100,” the amounts may differ. The new government needed records that officials could compare.',
-'Qin introduced common standards for writing, currency and measurements. It also extended roads and canals so messages and goods could move between regions.',
-'Shared standards helped officials govern across distance. The dynasty ended in 206 BCE, so administrative uniformity alone could not guarantee political stability.',0],
-'qin-shi-huang':['What can a buried army tell us about the First Emperor?',
-'Excavations beginning in 1974 uncovered thousands of life-size clay figures near Qin Shi Huang’s tomb.',
-'A tomb is a deliberate choice about what should accompany someone after death. The choice of an army gives us a clue about the identity the court wanted to preserve.',
-'Consider the scale of the project. Making and arranging so many figures required coordinated work. Placing an army beside a tomb carried the image of military command into a burial setting.',
-'The figures support an interpretation of power extending into the afterlife. They cannot tell us whether the people who made them admired the emperor.',0],
-tang:['How did ideas from abroad enter Tang court art?',
-'Chang’an, the Tang capital, welcomed visitors from distant regions. Court artists painted scenes of foreign envoys bringing gifts to the emperor.',
-'Diplomatic visits brought people, clothing and objects into the same place. Artists could encounter styles that had travelled far beyond their place of origin.',
-'Look at who brings the gifts and who receives them. Painters used foreign dress and objects to distinguish visitors while arranging the scene around the imperial court.',
-'These paintings show cultural exchange and how the court wished to portray its position. They tell us less about daily life outside the capital.',1],
-'li-bai':['How can a mountain become a companion in a poem?',
-'In Li Bai’s poem about sitting on Jingting Mountain, birds disappear and a cloud drifts away. The speaker remains with the mountain.',
-'Once the other moving things have gone, the reader faces a question. Does being alone necessarily mean feeling lonely?',
-'In Sam Hamill’s translation, attention shifts from things leaving to the speaker and mountain looking at each other. Giving the mountain a human action makes the gaze feel mutual.',
-'One reading is that solitude becomes companionship through close attention to nature. This is an interpretation of one translated poem, not a claim about every Tang poet.',3],
-ming:['Why did the early Ming court send fleets overseas?',
-'Between 1405 and 1433, the Ming court sponsored seven major expeditions led by Zheng He.',
-'The Yongle emperor wanted foreign rulers to recognise Ming power. He revived a system in which visiting representatives presented tribute and received gifts in return.',
-'The court sent ships, envoys and gifts to overseas ports. Visiting rulers or their representatives could travel back to China, turning a voyage into an ongoing diplomatic relationship.',
-'The voyages made imperial authority visible far from the capital. Their purpose included diplomacy, so measuring them only by the value of goods exchanged misses part of the story.',2],
-'zheng-he':['Why does Melaka belong in a history of Ming China?',
-'During the third expedition, from 1409 to 1411, Zheng He’s fleet visited Melaka, also written as Malacca, on the Malay Peninsula.',
-'A court in China needed contact with rulers overseas to build diplomatic ties. Ports offered places where those contacts could happen.',
-'Trace the third voyage in the source. Find Malacca and Ceylon, now Sri Lanka. Seeing both on one itinerary connects the Malay Peninsula with the wider Indian Ocean network.',
-'The recorded stop establishes direct contact between the Ming fleet and Melaka. A visit alone cannot establish political control over the port.',2]
-};
-function study(x){
- const [question,...answers]=research[x.id];
- const [name,url]=sources[answers.pop()];
- return '<div class="study"><small>'+x.name+' · '+x.chinese+'</small><h3>'+question+'</h3>'+answers.map((answer,i)=>'<h4>'+['What','Why','How','Conclusion'][i]+'</h4><p>'+answer+'</p>').join('')+'<a target="_blank" rel="noopener noreferrer" href="'+url+'">'+name+' ↗</a></div>';
+const Z=[
+ [
+  "甲骨上留下了什么？",
+  "大都会艺术博物馆收藏了一件刻有早期文字的商代甲骨。",
+  "商人通过占卜寻求指引，刻辞让部分占卜活动留下记录。",
+  "观察照片，分辨肉眼可见的刻痕与需要专家释读的内容。",
+  "这件实物证明当时有人在骨上刻字，仅凭藏品标签无法确定这次占卜问了什么。"
+ ],
+ [
+  "相同的铭文能证明器物原属一套吗？",
+  "一件西周青铜觯与一批礼器同藏，其中十一件有铭文。",
+  "礼器能帮助我们研究贵族家族与祖先祭祀的关系。",
+  "对照馆方记录，只有两组器物各自带有相同铭文。",
+  "部分器物之间有联系，但无法据此证明整批器物同时制成。"
+ ],
+ [
+  "官员怎样核对不同地区的记录？",
+  "秦统一六国，建立中央集权的行政体系。",
+  "各地量制不同，相同数字可能代表不同数量。",
+  "朝廷统一度量衡、货币和文字规范。",
+  "统一标准方便行政管理，却无法单独保证政权长久。"
+ ],
+ [
+  "史书里留下了谁的声音？",
+  "司马迁编写《史记》，记述了汉朝边境以外的族群。",
+  "后代修史借鉴《史记》，史家的分类方式也可能影响后人。",
+  "留意是谁给族群命名，再问当地人会怎样称呼自己。",
+  "史书记下了汉代作者的视角，外部称谓不足以证明族群的自我认同。"
+ ],
+ [
+  "文化传播能跨越政权边界吗？",
+  "汉亡后南北多个政权并存，佛教在此期间传播。",
+  "只按帝王更替读历史，容易忽略跨区域的变化。",
+  "对照两个年份，隋于581年建立，至589年才完成统一。",
+  "王朝建立与分裂局面结束可以发生在不同年份。"
+ ],
+ [
+  "为何要接通旧有河道？",
+  "七世纪，隋朝把多段水道连成跨区域运输网络。",
+  "人口密集地区依靠外地粮食，水道中断会限制运输。",
+  "连接既有河段后，粮食和物资可沿内河运往更远地区。",
+  "隋代的重要贡献在于整合，部分河段早在数百年前已经开凿。"
+ ],
+ [
+  "外国使节如何进入长安的艺术世界？",
+  "宫廷画家描绘外国使节进献礼物的场面。",
+  "外交往来把各地服饰和器物带进都城。",
+  "观察画家怎样区分来访者，又怎样把视线引向君主。",
+  "画作呈现宫廷眼中的国际交往，无法代表全城的日常生活。"
+ ],
+ [
+  "一幅画该归在哪个时期？",
+  "大都会艺术博物馆把《宫宴图》（暂译）的年代列为五代或北宋。",
+  "明确的政治分期容易让人高估艺术品断代的精度。",
+  "注意馆藏说明中的“或”字，它保留了960年前后两种可能。",
+  "研究笔记应保留两种断代，若要确定所属朝廷还需其他证据。"
+ ],
+ [
+  "一块雕版如何让更多人读到书？",
+  "宋人沿用早于宋代的雕版印刷术。",
+  "手抄书每复制一部都要重写全文。",
+  "工匠把一页文字刻上木版，反复刷墨覆纸，书价降低使更多读者有机会购书。",
+  "复制成本降低有助普及，但不能证明人人都识字或买得起书。"
+ ],
+ [
+  "人人都喜欢青花瓷吗？",
+  "景德镇出产的元代高足碗以釉下钴蓝绘出莲花。",
+  "装饰反映了制瓷设计与伊斯兰艺术的交流。",
+  "对照馆方说明，十四世纪后期有些鉴赏者更青睐单色釉。",
+  "工艺创新与收藏喜好可能有落差，单件器物无法说明各种偏好有多普遍。"
+ ],
+ [
+  "马六甲为何出现在明史研究中？",
+  "郑和第三次下西洋期间（1409至1411年）到访马六甲。",
+  "永乐帝希望海外统治者承认明朝的影响力。",
+  "在航行记载中找出马六甲和锡兰，港口让使节能与各地统治者接触。",
+  "到访记录证明海上交往，单凭一次到访无法推断政治管辖权。"
+ ],
+ [
+  "皇帝希望观众看到什么？",
+  "乾隆命人绘制十二卷长卷记录1751年南巡，第四卷描绘巡视水利工程。",
+  "黄河泥沙淤积是治水难题。",
+  "先找出引淮水入黄河、帮助冲沙的水工设施，再找画中的皇帝。",
+  "画家把治水工程与皇帝形象联系起来，仅凭御制画卷无法衡量实际成效。"
+ ]
+];
+const P=[
+ [
+  "King Wu",
+  "周武王",
+  "1",
+  "Led the Zhou conquest of Shang.",
+  "率周军击败商朝。",
+  "The victors explained their right to rule through the Mandate of Heaven. Read this as a political argument made by the new ruling house.",
+  "周人以天命解释统治权。研究时要区分战争结果与新王朝对自身合法性的解释。",
+  "13,0"
+ ],
+ [
+  "Qin Shi Huang",
+  "秦始皇",
+  "2",
+  "First emperor of unified China.",
+  "统一六国后的首位皇帝。",
+  "Thousands of clay figures near his tomb show the court’s ability to coordinate labour. Their scale cannot tell us whether the workers admired him.",
+  "陵墓附近的数千件陶俑体现朝廷组织劳力的能力，却无法说明工匠是否敬仰皇帝。",
+  "1"
+ ],
+ [
+  "Sima Qian",
+  "司马迁",
+  "3",
+  "Historian and author of the Shiji.",
+  "史学家，《史记》作者。",
+  "His history became a model for later writers. When reading accounts of border peoples, ask whose language survives and whose voice is missing.",
+  "他的著作成为后世修史的典范。阅读边地族群记载时，可追问谁留下了文字，又缺少谁的声音。",
+  "14"
+ ],
+ [
+  "Yang Jian",
+  "杨坚",
+  "5",
+  "Founder of Sui, also known as Emperor Wen.",
+  "隋朝开国皇帝，史称隋文帝。",
+  "He founded Sui in 581 and conquered the southern Chen in 589. These events give two different answers to when the new order began.",
+  "他于581年建隋，589年灭南陈。建立王朝与完成统一是两个不同的历史节点。",
+  "8"
+ ],
+ [
+  "Li Yuan",
+  "李渊",
+  "6",
+  "Founder of Tang, Emperor Gaozu.",
+  "唐朝开国皇帝，史称唐高祖。",
+  "Li Yuan rose amid revolts against Sui. The change of ruling house did not erase the transport networks built by earlier governments.",
+  "李渊在隋末动荡中崛起。朝代更替后，前代开凿的水运网络仍有长远影响。",
+  "8,24"
+ ],
+ [
+  "Li Bai",
+  "李白",
+  "6",
+  "Poet of the Tang court era.",
+  "唐代诗人。",
+  "In Sitting Alone on Jingting Mountain, birds and a cloud depart. The poet and mountain seem to look at one another. One reading is that solitude becomes companionship.",
+  "《独坐敬亭山》中，众鸟与孤云离去，诗人与山相看。可以把这理解为独处中的陪伴，这只是其中一种解读。",
+  "20"
+ ],
+ [
+  "Zhao Kuangyin",
+  "赵匡胤",
+  "8",
+  "Later Zhou commander and founder of Song.",
+  "后周将领，宋朝开国皇帝。",
+  "His rise in 960 connects the Five Dynasties and Song. Compare his earlier military office with his new position as emperor.",
+  "他于960年建宋，连接五代与宋朝。可对照他在后周的军职和称帝后的地位。",
+  "4"
+ ],
+ [
+  "Khubilai Khan",
+  "忽必烈",
+  "9",
+  "Mongol ruler who established Yuan.",
+  "建立元朝的蒙古统治者。",
+  "The Yuan name dates to 1271. The Southern Song fell in 1279. Political claims and territorial control changed on different schedules.",
+  "1271年定国号为元，1279年南宋灭亡。国号的确立与实际控制范围的扩大并不同步。",
+  "5,11"
+ ],
+ [
+  "Zhu Yuanzhang",
+  "朱元璋",
+  "10",
+  "Ming founder, the Hongwu emperor.",
+  "明朝开国皇帝，年号洪武。",
+  "His forces drove the Yuan court from its capital in 1368. Compare the loss of a capital with the disappearance of a ruling family.",
+  "1368年明军攻取元大都，元廷北撤。失去都城与统治家族消失是两回事。",
+  "6"
+ ],
+ [
+  "Zheng He",
+  "郑和",
+  "10",
+  "Admiral and maritime envoy.",
+  "航海家与明朝使节。",
+  "His third voyage connected Melaka and other Indian Ocean ports. A recorded visit supports contact, but does not establish sovereignty.",
+  "第三次下西洋曾到访马六甲等港口。航行记录能证明接触，不能据此认定主权归属。",
+  "21"
+ ],
+ [
+  "Qianlong",
+  "乾隆帝",
+  "11",
+  "Qing emperor who commissioned inspection scrolls.",
+  "下令绘制南巡图的清朝皇帝。",
+  "The fourth scroll frames the emperor as a supervisor of water control. Compare the political image with the separate question of engineering performance.",
+  "第四卷表现皇帝巡视治水工程。画中政治形象与工程实效需要不同的证据。",
+  "22"
+ ],
+ [
+  "Xu Yang",
+  "徐扬",
+  "11",
+  "Court painter of the Southern Inspection Tour.",
+  "绘制《乾隆南巡图》的宫廷画家。",
+  "His painted view of two rivers helps us ask how a court commission guided what viewers saw. Compare his position as artist with that of his patron.",
+  "他笔下的河流交汇处引导观众看见哪些细节？可对照画家的创作位置与委托者的政治身份。",
+  "22"
+ ]
+];
+const T=[
+ [
+  "Shang royal centres supported bronze production and divination. King Wu of Zhou defeated the Shang ruler. Later Zhou claims of heavenly approval also served to legitimise the conquest.",
+  "商王室中心发展青铜铸造与占卜。周武王击败商王，周人以天命解释政权更替，也为征服提供正当性。",
+  "0,13"
+ ],
+ [
+  "Zhou kings granted regional authority to aristocratic families. Powerful states competed as royal authority weakened. The royal house ended in 256 BCE, decades before Qin unification.",
+  "周王分封贵族，王权衰落后诸侯争霸。周王室于公元前256年终结，距离秦统一仍有数十年。",
+  "10"
+ ],
+ [
+  "Qin replaced rival states with centrally appointed officials. Civil war followed the First Emperor’s death. Han rulers retained parts of the administrative system.",
+  "秦以中央任命官员的制度治理各地。始皇死后爆发内战，汉朝沿用了部分秦制。",
+  "1,14"
+ ],
+ [
+  "Han rulers reunited the empire after civil war. Wang Mang interrupted Han rule in 9 CE. The restored court later lost power to regional commanders before the dynasty ended in 220.",
+  "汉在内战后统一天下。公元9年王莽代汉，汉室复兴后又逐渐失去对地方军事势力的控制，至220年终结。",
+  "2,15"
+ ],
+ [
+  "Rival courts governed different regions after Han rule. Yang Jian founded Sui in the north and brought the south under his rule in 589. Political consolidation took years.",
+  "汉亡后多方政权分治。杨坚在北方建隋，589年统一南北，政权整合经历多年。",
+  "8"
+ ],
+ [
+  "The Sui court mobilised labour on a large scale. Costly campaigns and revolts strained its rule. Li Yuan established Tang in 618.",
+  "隋廷大规模征发劳力，耗费巨大的征战与民变削弱统治。618年李渊建唐。",
+  "8"
+ ],
+ [
+  "Tang grew out of the Sui crisis. The An Lushan rebellion weakened the court, yet it survived for roughly another 150 years. Its end in 907 began a new period of regional rule.",
+  "唐兴于隋末动荡。安史之乱削弱朝廷，但唐仍延续约一个半世纪，907年灭亡后进入新的分治时期。",
+  "8,3"
+ ],
+ [
+  "Five courts succeeded one another in the north while other kingdoms governed elsewhere. In 960 the Later Zhou commander Zhao Kuangyin founded Song. Regional unification was still incomplete.",
+  "北方五朝相继，其他地区另有政权。960年后周将领赵匡胤建宋，各地尚未统一。",
+  "4"
+ ],
+ [
+  "Commerce and cities expanded under Song. The court moved south after losing the north. The Mongol-led Yuan completed its conquest in 1279, eight years after adopting the Yuan name.",
+  "宋代城市与商业发展，失去北方后朝廷南迁。蒙古统治者于1271年定国号为元，1279年灭南宋。",
+  "9,11,5,18"
+ ],
+ [
+  "Mongol rulers governed from Dadu. Natural disasters and corruption contributed to rebellion. In 1368 Ming forces took the capital and the Yuan court retreated north.",
+  "蒙古统治者以大都为都城。灾害和腐败助长反抗。1368年明军夺取大都，元廷北撤。",
+  "5,6"
+ ],
+ [
+  "Zhu Yuanzhang founded Ming in 1368. Military spending strained its finances. Li Zicheng took Beijing in 1644. Qing control spread over time as resistance continued.",
+  "朱元璋于1368年建明，后期军费加重财政负担。1644年李自成攻占北京，清廷在持续的抵抗中逐步扩大统治。",
+  "6,16"
+ ],
+ [
+  "Manchu rulers established control over much of the former Ming realm. Revolution spread in 1911. Military setbacks and negotiations preceded imperial abdication in February 1912.",
+  "满洲统治者逐步控制原明朝大部分疆域。1911年革命蔓延，清廷在军事失利与谈判后于1912年2月退位。",
+  "7,17"
+ ]
+];
+const U=[
+ "https://www.worldhistory.org/Mandate_of_Heaven/",
+ "https://www.metmuseum.org/es/essays/qin-dynasty-221-206-b-c",
+ "https://www.history.com/articles/han-dynasty",
+ "https://www.metmuseum.org/ko/essays/tang-dynasty-618-906",
+ "https://www.worldhistory.org/Emperor_Taizu_of_Song/",
+ "https://www.metmuseum.org/ko/essays/yuan-dynasty-1271-1368",
+ "https://www.history.com/articles/ming-dynasty",
+ "https://history.state.gov/milestones/1899-1913/chinese-rev",
+ "https://www.worldhistory.org/Sui_Dynasty/",
+ "https://www.metmuseum.org/essays/northern-song-dynasty-960-1127",
+ "https://www.worldhistory.org/Zhou_Dynasty/",
+ "https://afe.easia.columbia.edu/mongols/china/china4_a.htm",
+ "https://eprints.usm.my/60446/",
+ "https://www.worldhistory.org/timeline/Shang_Dynasty/",
+ "https://www.metmuseum.org/essays/han-dynasty-206-b-c-220-a-d",
+ "https://www.worldhistory.org/article/1174/the-early-three-kingdoms-period/",
+ "https://www.metmuseum.org/art/collection/search/36436",
+ "https://afe.easia.columbia.edu/qing/lp-hand-scroll.html",
+ "https://www.metmuseum.org/ja/essays/southern-song-dynasty-1127-1279",
+ "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/between-coin-and-kind-state-revenue-and-currency-changes-in-songyuan-taizhou/4A76A46E056F66E565D21C93277F4685",
+ "https://www.poetryfoundation.org/poems/48711/zazen-on-ching-ting-mountain",
+ "https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm",
+ "https://www.metmuseum.org/art/collection/search/49251",
+ "https://afe.easia.columbia.edu/timelines/china_timeline.htm",
+ "https://whc.unesco.org/en/list/1443/",
+ "https://www.metmuseum.org/it/essays/internationalism-in-the-tang-dynasty-618-906"
+];const $=id=>document.getElementById(id);
+let z=0,era=2,who=1,point=4;
+const L=(a,b)=>z?b:a;
+const names=['商','周','秦','汉','魏晋南北朝','隋','唐','五代','宋','元','明','清'];
+const title=i=>z?names[i]:R[i][0];
+const date=i=>z?R[i][1].replace('c. ','约').replace(/(\d+–\d+) BCE/,'前$1年').replace(' BCE','年前').replace(' CE','年').replace('206年前–220年','前206–220年'):R[i][1];
+const link=(u,n)=>'<a target="_blank" rel="noopener noreferrer" href="'+u.replaceAll('&','&amp;')+'">'+n+' ↗</a>';
+const labels=['World History Encyclopedia · 天命','The Met · 秦','HISTORY · 汉','The Met · 唐','World History Encyclopedia · 宋太祖','The Met · 元','HISTORY · 明','Office of the Historian · 1911–12','World History Encyclopedia · 隋','The Met · 北宋','World History Encyclopedia · 周','Columbia · 蒙古征服','USM · Masyella Masbaka (2023)','World History Encyclopedia · 商','The Met · 汉','World History Encyclopedia · 三国','The Met · 张风','Columbia · 清','The Met · 南宋','Cambridge · 两税法','Poetry Foundation · 李白','Columbia · 郑和','The Met · 徐扬','Columbia · 中国历史年表','UNESCO · 大运河','The Met · 长安'];
+const refs=ids=>'<div class="refs">'+ids.split(',').map(i=>link(U[i],labels[i])).join('')+'</div>';
+const put=(id,s)=>$(id).innerHTML=s;
+const opt=(n,i)=>'<option value="'+i+'">'+n+'</option>';
+const questions=i=>z?Z[i]:R[i].slice(2,7);
+function buildPeriods(){
+ put('periods',R.map((r,i)=>{
+ const [q,...answers]=questions(i);
+ const heads=z?['史实 · 发生了什么','背景 · 为什么','方法 · 如何研究','结论与局限']:['What · Evidence','Why · Context','How · Investigation','Conclusion & limits'];
+ return '<details id="period-'+i+'"><summary><span>'+date(i)+'</span><strong>'+title(i)+'</strong><span>'+q+'</span></summary><div><h4>'+L('Rise & transition','兴起与转折')+'</h4><p>'+T[i][z]+'</p>'+answers.map((a,j)=>'<h4>'+heads[j]+'</h4><p>'+a+'</p>').join('')+'<h4>'+L('Sources','资料来源')+'</h4>'+link(r[8],z?'主题资料 · '+r[7].split(' · ')[0]:r[7])+refs(T[i][2])+'</div></details>'}).join(''));filterPeriods()
 }
-
-const el=id=>document.getElementById(id);
-let era=dynasties[0],person=figures[0];
-const homeOf=f=>dynasties.find(d=>d.id===f.dynasty);
-function filter(id,search){
- const q=el(search).value.trim().toLowerCase();
- let count=0;
- for(const b of el(id).querySelectorAll('button')){
-  b.hidden=!b.dataset.key.includes(q);
-  if(!b.hidden) count++;
- }
- el(id).lastElementChild.hidden=!!count;
+function filterPeriods(){
+ const q=$('find').value.trim().toLowerCase();let count=0;
+ R.forEach((r,i)=>{const show=[...r.slice(0,7),...Z[i],...T[i].slice(0,2),date(i)].join(' ').toLowerCase().includes(q);$('period-'+i).hidden=!show;if(show)count++});
+ $('empty').hidden=count>0
 }
-function build(id,search,list,isEra){
- for(const item of list){
-  const b=document.createElement('button');
-  b.className='card';
-  const meta=isEra?item.date:homeOf(item).name;
-  b.dataset.key=[item.name,item.chinese,meta,item.note||item.role].join(' ').toLowerCase();
-  b.dataset.id=item.id;
-  b.innerHTML='<i aria-hidden="true">'+item.chinese[0]+'</i><em>'+meta+'</em><strong>'+item.name+' · '+item.chinese+'</strong><p>'+(item.note||item.role)+'</p>';
-  b.onclick=()=>{if(isEra)era=item;else person=item;el('activity').value='';render()};
-  el(id).append(b);
- }
- const empty=document.createElement('p');
- empty.textContent='No matches. Clear your search to see all choices.';
- el(id).append(empty);
- el(search).oninput=()=>filter(id,search);
+const places=[
+['Chang’an / Xi’an','长安／西安',108.94,34.26,'Tang diplomats and artists','唐代的使节与画家','A capital was also a point of exchange. Compare court paintings of envoys with the claims their patrons wanted to make.','长安既是都城也是交流中心。观察使节画作，再思考赞助者希望传达怎样的信息。','25'],
+['Kaifeng','开封',114.31,34.80,'Northern Song capital','北宋都城','Bianliang, present-day Kaifeng, was the northern capital. Select Hangzhou to see the southward shift after 1127.','汴梁即今开封，是北宋都城。选择杭州，对照1127年之后政治中心南移的方向。','9'],
+['Hangzhou','杭州',120.15,30.27,'Southern Song court','南宋朝廷','After the fall of the northern capital the court eventually settled at Lin’an, now Hangzhou. The points represent different periods.','北方都城失守后，朝廷辗转南下，最终定都临安，即今杭州。两座城市代表不同阶段。','18'],
+['Dadu / Beijing','大都／北京',116.41,39.90,'Yuan political centre','元代政治中心','Mongol rulers governed from Dadu. In 1368 the city passed to Ming forces. A change of rulers need not mean a change of city.','元朝以大都为政治中心。1368年明军占领此城。同一地点经历了不同政权的统治。','23,6'],
+['Kudat','古达',116.84,6.88,'Sabah · Cargo evidence','沙巴 · 船货证据','Two wrecks studied off Kudat offer evidence of maritime exchange. This marker indicates the town, not a wreck location.','古达附近的两处沉船遗址为海上交流提供资料。此处仅标示城镇位置。','12'],
+['Melaka','马六甲',102.25,2.19,'Ming diplomacy','明代外交','A stop on Zheng He’s third voyage. This documentary record belongs centuries after the proposed Song dates for the Kudat cargoes.','郑和第三次下西洋曾到访此地。这段文献记载比古达船货的推定宋代年代晚数百年。','21,12']];
+function map(){
+ let s='';
+ for(let i=100;i<=125;i+=5){const x=(i-96)*11;s+='<path stroke="#374548" d="M'+x+' 20V396"/><text class="tick" y="15" x="'+(x-12)+'">'+i+'°E</text>'}
+ for(let i=0;i<=40;i+=10){const y=396-i*9;s+='<path stroke="#374548" d="M34 '+y+'H375"/><text class="tick" x="4" y="'+y+'">'+i+'°N</text>'}
+ put('map',s+places.map((p,i)=>{const x=(p[2]-96)*11,y=396-p[3]*9,left=i===0;
+ return '<g role="button" tabindex="0" aria-pressed="'+(i===point)+'" aria-label="'+p[z]+'" data-place="'+i+'" transform="translate('+x+' '+y+')" class="'+(i===point?'chosen':'')+'"><rect x="-14" y="-14" width="28" height="28"/><circle r="6"/><text y="4" x="'+(left?-10:10)+'" text-anchor="'+(left?'end':'start')+'">'+p[z]+'</text></g>'}).join(''));
+ $('place').value=point;
+ const p=places[point];put('site','<h3>'+p[4+z]+'</h3><small>'+p[3]+'°N · '+p[2]+'°E</small><p>'+p[6+z]+'</p>'+refs(p[8])+link('https://www.openstreetmap.org/#map=9/'+p[3]+'/'+p[2],L('Explore on OpenStreetMap','在开放街图查看')))
 }
+function pick(e){const g=e.target.closest('[data-place]');if(!g)return;point=+g.dataset.place;map();$('map').querySelectorAll('g')[point].focus({preventScroll:true})}
+$('map').onclick=pick;$('map').onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();pick(e)}};
+$('place').onchange=e=>{point=+e.target.value;map()};
+function listPeople(){
+ const q=$('personsearch').value.trim().toLowerCase();
+ const ids=P.map((p,i)=>i).filter(i=>[...P[i].slice(0,2),...P[i].slice(3,5),R[+P[i][2]][0]].join(' ').toLowerCase().includes(q));
+ put('person',ids.map(i=>opt(P[i][z]+' · '+names[P[i][2]],i)).join('')||opt(L('No matches','没有匹配人物'),-1));
+ $('person').disabled=!ids.length;
+ if(ids.length&&!ids.includes(who))who=ids[0];
+ if(ids.length)$('person').value=who;
+ compare()
+}
+function compare(){
+ $('era').value=era;
+ put('erainfo','<h3>'+date(era)+'</h3><p>'+T[era][z]+'</p>'+refs(T[era][2]));
+ if($('person').disabled){put('bio','');put('pair',L('Clear the search to see all people.','清空搜索即可显示所有人物。'));return}
+ const p=P[who],home=+p[2],match=home===era;
+ put('bio','<h3>'+p[z]+' · '+p[1-z]+'</h3><small>'+title(home)+'</small><p>'+p[3+z]+'</p><p>'+p[5+z]+'</p>'+refs(p[7]));
+ put('pair','<small>'+L('Featured association','人物与时期')+'</small><h3>'+title(era)+' × '+p[z]+'</h3><p>'+(match?L('This profile connects to the selected period. ','这份人物资料与所选时期相关。')+questions(era)[0]:L('This profile focuses on ','此人物主要归入')+title(home)+' ('+date(home)+'). '+L('A person can live through more than one period.','一个人可能经历多个时期。'))+'</p>'+(match?'':'<button class="action" id="match">'+L('Select ','选择')+title(home)+'</button>')+' <button id="jump">'+L('Read the era study','阅读时期研究')+'</button>');
+ if(!match)$('match').onclick=()=>{era=home;clearActivity();compare()};
+ $('jump').onclick=()=>{$('find').value='';filterPeriods();const d=$('period-'+era);d.open=true;d.scrollIntoView();d.querySelector('summary').focus({preventScroll:true})}
+}
+const activities=[
+['Kota Kinabalu classroom','亚庇课堂',2,1,'Two districts report 100 units of grain. What must you know before comparing them?','两个地区都上报一百单位粮食，比较之前要先知道什么？'],
+['Penang poetry circle','槟城诗社',6,5,'Which image in Li Bai’s poem changes loneliness into companionship for you?','李白诗中的哪个意象让你从孤独读到陪伴？'],
+['Melaka museum','马六甲博物馆',10,9,'Which fact supports a visit, and what further evidence would a claim of political control require?','哪项证据说明曾经到访？若主张政治管辖还需要什么证据？'],
+['Kudat field notes','古达考察笔记',8,6,'Compare the proposed date of the wreck with the founding of Song. Why can the cargo alone tell us so little about the emperor?','对比沉船推定年代与宋朝建国时间。为什么仅凭船货难以推断皇帝的作为？']];
+function clearActivity(){$('activity').value='';put('task','')}
+function showTask(){const a=activities[$('activity').value];put('task',a?a[4+z]:'')}
+$('activity').onchange=()=>{const a=activities[$('activity').value];if(a){era=a[2];who=a[3];$('personsearch').value='';listPeople()}showTask()};
+$('personsearch').oninput=()=>{clearActivity();listPeople()};
+$('person').onchange=e=>{who=+e.target.value;clearActivity();compare()};
+$('era').onchange=e=>{era=+e.target.value;clearActivity();compare()};
+$('find').oninput=filterPeriods;
+function block(a,b,c,d,ids){return '<article class="pane"><h3>'+L(a,b)+'</h3><p>'+L(c,d)+'</p>'+refs(ids)+'</article>'}
 function render(){
- for(const b of document.querySelectorAll('.card'))b.setAttribute('aria-pressed',String([era.id,person.id].includes(b.dataset.id)));
- const home=homeOf(person),same=home===era;
- el('status').textContent=same?'03   /   Same era':'03   /   Different eras';
- el('pair').textContent=era.name+' × '+person.name;
- el('note').textContent=same?person.connection:person.name+' belongs to the '+home.name+' ('+home.date+'). Compare this with the '+era.name+' ('+era.date+').';
- el('details').innerHTML=[era,person].map(study).join('');
- el('match').hidden=same;
- el('match').textContent='Show '+person.name+' with the '+home.name+' →';
- el('prompt').textContent=starters.find(s=>s.id===el('activity').value)?.prompt||'';
- filter('eras','ds');filter('people','fs');
+ const open=Array.from(document.querySelectorAll('details[open]')).map(d=>d.id),chosen=$('activity').value;
+ document.documentElement.lang=L('en','zh');document.title=L('Chinese History & Policy Archive','中国历史与政策研究档案馆');
+ put('brand','<b>史</b>'+L('History Archive','历史档案馆'));put('lang',L('中文','English'));put('reset',L('Reset','重置'));
+ put('kicker',L('Research archive · Shang to Qing','研究档案 · 从商到清'));put('headline',L('Chinese History & Policy','中国历史与政策'));put('intro',L('Read a court painting, follow a shipment of grain, or examine what a shipwreck off Sabah can tell us.','从宫廷画卷、运粮水道到沙巴海域的沉船，跟着证据读历史。'));
+ const ids=['timeline','policy','atlas','malaysia','compare','method'],nav=z?['历史时间线','治理与经济','历史地图','马来西亚','人物对照','研究方法']:['Timeline','Policy','Map','Malaysia','Compare','Sources'];
+ put('links',ids.map((id,i)=>'<a href="#'+id+'">'+nav[i]+'</a>').join(''));
+ put('tt',L('12 periods · Shang to Qing','十二个时期 · 商至清'));put('guide',L('Open two periods to compare their turning points. These selected periods overlap and omit some regional states.','可同时展开多个时期，对照政权转折。各时期会有重叠，此处未列出所有地方政权。'));
+ for(const [id,a,b] of [['find','Search periods or themes','搜索时期或主题'],['personsearch','Search people or eras','搜索人物或朝代']]){$(id).placeholder=L(a,b);$(id).setAttribute('aria-label',L(a,b))}
+ put('empty',L('No period matches. Try “canal” or “宋”.','未找到相关时期。试试“运河”或“宋”。'));buildPeriods();open.forEach(id=>$(id).open=true);
+ put('dating',L('Dates vary by convention. We use 1271 for the Yuan name and 1279 for the fall of Southern Song. For Qing, 1911 marks the revolution and 1912 the abdication.','不同资料的分期标准有别。1271年为元朝定国号之年，1279年为南宋灭亡之年。1911年发生辛亥革命，1912年清帝退位。')+refs('23,5,11,7'));
+ put('policy','<h2>'+L('Who paid, who benefited?','谁承担成本，谁从中受益？')+'</h2><div class="duo">'+
+ block('Taxation · Tang to Song','税收 · 从唐到宋','The Two-Tax Law of 780 grouped levies around land and households. Southern Song assessments considered property and productive capacity. Imagine two farms of equal size with different harvests. Which tax base would treat their owners more fairly? A rule on paper cannot show what each household ultimately paid.','780年实行的两税法将多种赋税归并为地税与户税。南宋计税考虑财产与生产能力。假设两块农田面积相同、收成不同，怎样计税更公平？仅凭制度条文无法确定每户实际负担。','19')+
+ block('Infrastructure · Sui waterways','基建 · 隋代水运','Connected canals helped move grain between regions. Compare the gains to recipients with the demands on labourers who built the system. Before calling the policy a success, look for both transport records and evidence of labour obligations.','运河连接各地，便利粮食运输。把收粮地区的收益与修河者承担的劳役放在一起看。要评价成效，需兼顾运输记录和徭役资料。','24,8')+'</div>');
+ put('mt',L('Places across time','历史地点对照'));put('mg',L('Choose a point on this coordinate map. Compare Kaifeng and Hangzhou to follow the Song court south. Modern city centres are approximate. No historical borders or exact routes are implied.','点击坐标图上的地点，对照开封与杭州，观察宋廷南迁方向。坐标取现代城市的大致中心，不表示历史疆界或确切路线。'));$('map').setAttribute('aria-label',$('mt').textContent);put('pl',L('Explore a location','选择地点'));put('place',places.map((p,i)=>opt(p[z],i)).join(''));map();
+ put('malaysia','<h2>'+L('Malaysia · Two kinds of evidence','马来西亚 · 两种证据')+'</h2><div class="duo">'+
+ block('Kudat, Sabah · Shipwrecks','沙巴古达 · 沉船','Masyella Masbaka’s 2023 USM thesis examined 2,590 ceramic samples from museum and private collections associated with two wrecks. It proposes a Northern Song date for Tanjung Simpang Mengayau and a Southern Song date for Jade Dragon. Ceramic styles help estimate a period. They cannot establish the exact destination, crew or sinking date.','马来西亚理科大学研究者 Masyella Masbaka 在2023年博士论文中分析了两处沉船的2,590件陶瓷样本，来源包括沙巴博物馆和私人收藏。论文推测 Tanjung Simpang Mengayau 沉船属北宋时期，Jade Dragon 沉船属南宋时期。器形风格能帮助断代，却无法单独确定目的港、船员身份或沉没日期。','12')+
+ block('Melaka · Voyage accounts','马六甲 · 航行记载','Columbia’s account places Zheng He at Malacca during the third expedition of 1409–1411. The proposed Kudat dates are centuries earlier. Neither source connects the Kudat wrecks to Zheng He. What evidence would you need to identify a particular ship?','哥伦比亚大学资料记述，郑和在1409至1411年第三次下西洋时到访马六甲。古达两艘沉船的推定年代早了数百年，两份资料均未把沉船与郑和相连。要确认一艘船的身份，还需要哪些证据？','21,12')+'</div>');
+ put('ct',L('Compare 12 figures with 12 periods','十二位人物与十二个时期'));put('dl',L('Period','历史时期'));put('fl',L('Historical figure','历史人物'));put('al',L('Malaysia · Study prompts','马来西亚 · 学习活动'));
+ put('era',R.map((r,i)=>opt(title(i),i)).join(''));put('activity',opt(L('Choose an activity','选择活动'),'')+activities.map((a,i)=>opt(a[z],i)).join(''));$('activity').value=chosen;showTask();listPeople();
+ put('method','<h2>'+L('How to read the sources','如何阅读史料')+'</h2><p>'+L('Evidence is the object, text or record cited. Interpretation is the argument drawn from it. Uncertainty remains where more than one reading fits, as with the Palace banquet painting. Follow each entry’s links to the catalogue or study. Source pages retain their original language.','证据来自文物、文本或档案，解读是依据证据提出的论点。若存在多种可能，例如《宫宴图》的断代，应保留不确定性。各条目附馆藏或研究链接，外部网页保留原文。')+'</p>'+refs('23,12,19'));put('top',L('↑ Back to navigation','↑ 返回导航'))
 }
-function clearSearch(){el('ds').value=el('fs').value=''}
-build('eras','ds',dynasties,true);build('people','fs',figures,false);
-for(const s of starters)el('activity').add(new Option(s.title,s.id));
-el('activity').onchange=()=>{
- const s=starters.find(x=>x.id===el('activity').value);
- if(s){clearSearch();era=dynasties.find(x=>x.id===s.d);person=figures.find(x=>x.id===s.f)}
- render();
-};
-el('match').onclick=()=>{clearSearch();era=homeOf(person);render()};
-el('reset').onclick=()=>{for(const panel of document.querySelectorAll('details[open]'))panel.open=false;clearSearch();era=dynasties[0];person=figures[0];el('activity').value='';render()};
+$('lang').onclick=()=>{z=1-z;render()};
+$('reset').onclick=()=>{era=2;who=1;point=4;$('find').value=$('personsearch').value='';clearActivity();document.querySelectorAll('details[open]').forEach(d=>d.open=false);render()};
 render();
-</script></html>
+</script></body></html>
